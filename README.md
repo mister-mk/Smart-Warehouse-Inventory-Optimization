@@ -78,7 +78,7 @@ Smart-Warehouse-Inventory-Optimization/
 │   └── Inventory_Analysis.xlsx
 │
 ├── PowerBI/
-│   └── Inventory_Dashboard.pbix
+│   └── Warehouse & Inventory Optimization.pbix
 │
 ├── Dashboard_Screenshots/
 │
